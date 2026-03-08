@@ -217,7 +217,7 @@ export default function ViewProductPage() {
               </div>
               <button
                 onClick={() => navigate('/dashboard')}
-                className="text-gray-700 hover:text-gray-900"
+                className="text-white hover:text-white"
               >
                 <svg className="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
